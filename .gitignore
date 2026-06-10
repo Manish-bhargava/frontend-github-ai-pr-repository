@@ -1,0 +1,12 @@
+./node_modules
+*$py.class
+
+Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+node_modules
+-----------------------------
+Environment Variables
+-----------------------------
