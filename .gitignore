@@ -10,3 +10,8 @@ node_modules
 -----------------------------
 Environment Variables
 -----------------------------
+.env
+*.pem
+venv/
+node_modules/
+__pycache__/
